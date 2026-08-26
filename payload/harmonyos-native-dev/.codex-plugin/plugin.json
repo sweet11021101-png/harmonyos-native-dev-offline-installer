@@ -1,0 +1,22 @@
+{
+  "name": "harmonyos-native-dev",
+  "version": "0.1.0+codex.20260820095840",
+  "description": "HarmonyOS and ArkTS development knowledge, diagnostics, and project scaffolding for Codex.",
+  "author": {
+    "name": "JERRY_SONG"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "HarmonyOS Native Dev",
+    "shortDescription": "Build and debug native HarmonyOS apps.",
+    "longDescription": "Four independent skills for ArkTS syntax, compile errors, runtime crashes, and native HarmonyOS project creation.",
+    "developerName": "JERRY_SONG",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Knowledge",
+      "Diagnostics",
+      "Scaffolding"
+    ],
+    "defaultPrompt": "Help me build or debug a native HarmonyOS app."
+  }
+}

@@ -1,0 +1,26 @@
+HarmonyOS Native Dev 离线安装包
+================================
+
+适用环境：Windows 版 ChatGPT 桌面应用，并且左侧可以看到 Plugins 插件入口。
+
+安装：
+1. 必须先完整解压 ZIP，不能直接在压缩包预览窗口里运行。
+2. 双击“双击安装 HarmonyOS Native Dev.cmd”。
+3. 安装窗口显示成功后，完全退出并重新打开 ChatGPT 桌面版。
+4. 如果脚本没有自动完成最后一步：打开 Plugins → Personal → HarmonyOS Native Dev → Install。
+5. 新建聊天，输入：使用 HarmonyOS Native Dev 帮我创建或排查鸿蒙 ArkTS 项目。
+
+插件包含四项独立技能：
+- ArkTS 编译错误修复
+- ArkTS 语法与 ArkUI 规范
+- HarmonyOS/ArkTS 运行时崩溃诊断
+- 原生 HarmonyOS 项目创建
+
+说明：
+- 安装器不会删除或覆盖其他插件条目。
+- 如果发现同名旧版本，会先创建备份再更新。
+- 本安装包不包含任何 ChatGPT 会话、聊天记录或其他会话上传的项目 ZIP。
+- 运行时诊断和真机调试功能仍需要队友自己的 DevEco Studio、HarmonyOS SDK 或设备环境。
+
+卸载：
+在 ChatGPT 的 Plugins 列表中卸载或停用 HarmonyOS Native Dev 即可。
